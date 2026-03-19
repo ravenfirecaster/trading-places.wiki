@@ -1,4 +1,5 @@
 A Point of Interest is an area that can be explored by adventurers for fun and profit! Points of Interest can include areas like towers, castles, dungeons, caves, and other miscellaneous places to be explored. 
+
 At the start of a new game, a predetermined set of Points of Interest will be generated to get the game started. Over time, Points of Interest will spawn at a slow rate, up to a maximum limit. Adventurers can explore, either of their own volition or encouraged by Bounty, to seek out and spawn new Points of Interest. Points of Interest will spawn at a specific difficulty level, which will correspond roughly with the optimal experience level of the adventurer needed to successfully hunt there. Points of Interest will have a set goal or objective to attain in order to complete the area. Objectives can include: finding a specific object; clearing out all of the monsters; defeating a monster spawner; defeating a boss. Once completed, the Point of Interest will disappear. 
 
 Points of Interest will fall into two categories:
