@@ -1,0 +1,9 @@
+While adventurers cannot be controlled directly, bounties can be placed to encourage adventurers to perform a certain task. Adventurers may perform any of these tasks on their own, depending on their personality; a bounty simply helps to motivate adventurers, provides additional funds into the adventurers' pockets for spending back at the trade market, and can increase the trade market's reputation to encourage other adventurers to visit.
+
+The following types of bounties can be set:
+
+* **Explore**:  Adventurers will be encouraged to seek out new Points of Interest. Increasing the amount of the bounty will only help persuade potential adventurers to join in; the amount of money invested will have no impact on the type or quality of Point of Interest discovered.
+* **Gather**:  Adventurers will be encouraged to search for a particular resource to bring back to the trade market. Note that, while a bounty can be set for a resource not currently available, the bounty will never be filled if the adventurers cannot find the resource!
+* **Clear**:  Adventurers will be encouraged to venture out to a specific Point of Interest, with the intent of completing a full clear of that Point of Interest. Adventurers who are not actively engaged in the Point of Interest when it is cleared (ex. they had to retreat temporarily back to the village for healing or were at full capacity and chose to return to sell their loot) will not be eligible for the reward from the bounty.
+
+Only a limited number of bounties can be established concurrently. Bounties can be canceled at any time. Additional funding can be added to a bounty to try and increase its attractiveness, but funding cannot be withdrawn from an established bounty.
