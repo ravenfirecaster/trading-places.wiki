@@ -1,0 +1,3 @@
+A Relic is a type of item. Relics can be found from [Points of Interest](https://github.com/ravenfirecaster/trading-places/wiki/Point-of-Interest) at a very low probability. Artisans can also become "inspired" to create a new relic.
+
+Relics will provide global bonuses to the village, including but not limited to increasing reputation, improving artisan crafting speeds/results, and increasing the profits made by the trade market. Only a limited number of relics can be active at once, based on the level of the village.
