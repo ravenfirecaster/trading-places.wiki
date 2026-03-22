@@ -1,0 +1,1 @@
+**Quick Start**: After finishing (successfully or unsuccessfully) the game the first time, players will be presented with a Quick Start option for subsequent game runs. The Quick Start will provide players with 25% of their highest attained gold and reputation in a run, in order to help kickstart the new run and progress faster.
