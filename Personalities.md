@@ -3,7 +3,7 @@
 Personalities take the form of percentage scores from 0 - 100. Having too high or too low of a score in a specific area can have undesirable effects on the NPC's decision-making. Personalities fall into the following categories:
 
 * Lust: 
-* * Adventurers: reluctance to sell valuable items; desire to purchase and keep valuable items
+  * Adventurers: reluctance to sell valuable items; desire to purchase and keep valuable items
 * * Artisans: reluctance to sell valuable items
 * * Visitors: desire to purchase valuable items
 * Gluttony
