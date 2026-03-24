@@ -4,8 +4,8 @@ Personalities take the form of percentage scores from 0 - 100. Having too high o
 
 * Lust: 
   * Adventurers: reluctance to sell valuable items; desire to purchase and keep valuable items
-* * Artisans: reluctance to sell valuable items
-* * Visitors: desire to purchase valuable items
+  * Artisans: reluctance to sell valuable items
+  * Visitors: desire to purchase valuable items
 * Gluttony
 * Greed
 * Sloth
