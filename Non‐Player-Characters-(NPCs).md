@@ -7,4 +7,4 @@ Non-Player Characters (NPCs) perform all of the [actions](https://github.com/rav
 NPCs have certain characteristics which influence their daily lives:
 
 * [Personalities](https://github.com/ravenfirecaster/trading-places/wiki/Personalities):  these help influences the decision-making process when taking actions
-* Traits:  these help modify the outcome of those actions
+* [Traits](https://github.com/ravenfirecaster/trading-places/wiki/Traits):  these help modify the outcome of those actions
