@@ -1,4 +1,4 @@
-## # Welcome to Trading Places!
+## Welcome to Trading Places!
 
 Trading Places is an in-development game concept. At its heart, Trading Places is intended to fall under the idle/simulation/town-management umbrella of genres. Inspiration comes from games such as Majesty and The Leviathan's Fantasy, where the player is only given [tools](https://github.com/ravenfirecaster/trading-places/wiki/Bounty) to influence the actions of the [characters](https://github.com/ravenfirecaster/trading-places/wiki/Non%E2%80%90Player-Characters-(NPCs)) in the game without being able to control the characters directly. In fact, taking a nod from story-telling games like Dwarf Fortress, there is a strong desire for a player to have the option of "playing" the game simply by clicking the start button and walking away, allowing the various aspects of the game to play out autonomously based on the [personalities](https://github.com/ravenfirecaster/trading-places/wiki/Personalities) randomly generated at world creation.
 
