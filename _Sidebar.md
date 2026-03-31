@@ -4,6 +4,10 @@
   * [Actions](https://github.com/ravenfirecaster/trading-places/wiki/Actions)
   * [Bounties](https://github.com/ravenfirecaster/trading-places/wiki/Bounties)
   * Items
+    * Attributes
+      * Durability
+      * Quality
+      * Value
     * Crafted Items
       * [Relics](https://github.com/ravenfirecaster/trading-places/wiki/Relics)
     * Crafting Materials
