@@ -1,4 +1,4 @@
-All [NPCs](https://github.com/ravenfirecaster/trading-places/wiki/Non%E2%80%90Player-Characters-(NPCs)) perform some type of action while visiting the village. Periodically, NPCs will need to make a decision to continue performing their current action or to take a new action. This decision-making process can be influenced by multiple factors, including the NPC's current state, (ex. Am I hungry? Am I wounded? Is my inventory full?) available bounties, and their personality.
+All [NPCs](https://github.com/ravenfirecaster/trading-places/wiki/Non%E2%80%90Player-Characters-(NPCs)) perform some type of action while visiting the village. Periodically, NPCs will need to make a decision to continue performing their current action or to take a new action. This decision-making process can be influenced by multiple factors, including the NPC's current state, (ex. Am I hungry? Am I wounded? Is my inventory full?) available [bounties](https://github.com/ravenfirecaster/trading-places/wiki/Bounties), and their [personality](https://github.com/ravenfirecaster/trading-places/wiki/Personalities).
 
 Actions can include the following for each NPC type:
 
