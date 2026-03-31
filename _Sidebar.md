@@ -18,6 +18,7 @@
   * The Village
     * Inn
     * Permanent Residences
+    * Reputation
     * Restaurant
     * Trade Market
     * Workshops
