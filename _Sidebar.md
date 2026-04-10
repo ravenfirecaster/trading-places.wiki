@@ -27,3 +27,4 @@
     * [Trade Market](https://github.com/ravenfirecaster/trading-places/wiki/Trade-Market)
     * Workshops
 * [Game Settings](https://github.com/ravenfirecaster/trading-places/wiki/Game-Settings)
+* [Issues](https://github.com/ravenfirecaster/trading-places/wiki/Issues)
